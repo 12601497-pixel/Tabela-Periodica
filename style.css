@@ -1,0 +1,110 @@
+td:empty{
+    border:none;
+}*
+
+{
+    background-color: black;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+table{
+    width: 100%;
+    height: 100vh;
+}
+
+td{
+    width: 5%;
+    height: 8vh;
+}
+
+ul{color: white;
+    
+}
+
+.MetaisAlcalinos{
+    color: #36b456;
+}
+
+.AlcalinosTerrosos{
+    color: #7fffd4;
+}
+
+.MetaisTransicao{
+    color: #d31d54;
+}
+
+.Familia13{
+    color: #be870e;
+}
+
+.Familia14{
+    color: #072e47;
+}
+
+.Familia15{
+    color: #ffff01;
+}
+
+.Calcogenios{
+    color: #a54343;
+}
+
+.Halogenios{
+    color: #ff0000;
+}
+
+.GasesNobres{
+    color: #ffc0cb;
+}
+
+.Hidrogenio{
+    color: #ffffff;
+}
+
+.Lantanideos{
+    color: #d87093;
+}
+
+.Actinideos{
+    color: #ff00dd;
+}
+.legenda{
+margin-top:40px;
+color:white;
+font-family:Arial;
+}
+
+.legenda{
+display:grid;
+grid-template-columns: repeat(4, auto);
+gap:10px 30px;
+color:white;
+margin-top:30px;
+font-family:Arial;
+}
+
+.item{
+display:flex;
+align-items:center;
+}
+
+.cor{
+width:18px;
+height:18px;
+margin-right:8px;
+display:inline-block;
+}
+
+.alcalino{background:#00ff90;}
+.alcalino-terroso{background:#66ffff;}
+.transicao{background:#ff4d6d;}
+.ametal{background:#ffff00;}
+.gas-nobre{background:#ffffff;}
+.halogenio{background:#ff0000;}
+.lantanideos{background:#ff66cc;}
+.actinideos{background:#ff00ff;}
+
+.legenda{
+justify-content:center;
+}
